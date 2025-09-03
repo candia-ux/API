@@ -17,7 +17,7 @@ const DogImageClient: React.FC = () => {
     setLoading(true);
     setError(null);
     try {
-      const response = await fetch('https://dog.ceo/api/breeds/image/random');
+      const response = await fetch('https://goweather.herokuapp.com/weather/bern');
       const data: DogApiResponse =   await response.json();
       setImageUrl  (data.message);
     } catch (err) {
